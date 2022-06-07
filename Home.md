@@ -1,6 +1,7 @@
 # Welcome to the sdzwa-sensor-dashboard-backend wiki!
 
 The SDZWA Sensor Dashboard backend was built by employing Prisma (Object Relationship Manager tool), Docker, and SQLite components. The frontend is connected to the backend using REST API calls such as POST and GET.
+
 <img width="893" alt="Screen Shot 2022-06-06 at 9 34 54 PM" src="https://user-images.githubusercontent.com/32802109/172296747-4b48e468-655c-46a4-bd04-dc50d9fcf796.png">
 
 Overall system architecture (frontend + backend) resembles that of the diagram above. The back-end portion of this project involves the SQLite database built and managed using Prisma, that is hosted on a Node.js server (hosted using Docker) and connected to the frontend using API calls for retrieving and updating user and sensor data.
@@ -8,8 +9,11 @@ Overall system architecture (frontend + backend) resembles that of the diagram a
 <img width="1263" alt="Screen Shot 2022-06-06 at 9 32 23 PM" src="https://user-images.githubusercontent.com/32802109/172296502-336bd8db-78c2-4c32-af3e-4c66d86ad327.png">
 
 ## Design Choices 
-1. Availability - A local datastore that is available and deployable on any device, without connecting to the internet. 
-2. Simplicity - A simple data model/schema that can be iterated upon, and that supports the sensor-board application's expected API.  
+
+1. Availability - A local datastore that is available and deployable on any device, without connecting to the internet.
+ 
+2. Simplicity - A simple data model/schema that can be iterated upon, and that supports the sensor-board application's expected API. 
+ 
 3. Security - Basic data security with respect to how sensitive information like passwords are stored, encrypted, and accessed in the database (salted hash encryption, token authorization).
 
 ## Data Schema
